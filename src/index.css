@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-navy: #0F294A;
+  --color-brand-emerald: #047857;
+
+  --color-light-primary: #00142F;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F294A;
+  --color-light-on-primary-container: #D5E3FF;
+  --color-light-secondary: #006C4E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #97F5CC;
+  --color-light-on-secondary-container: #003827;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-warning: #9B4500;
+  --color-light-warning-container: #FFDBCA;
+  --color-light-on-warning-container: #331200;
+  --color-light-info: #006399;
+  --color-light-info-container: #CDE5FF;
+  --color-light-on-info-container: #001D32;
+  --color-light-surface: #F8F9FF;
+  --color-light-surface-lowest: #FFFFFF;
+  --color-light-surface-low: #EFF4FF;
+  --color-light-surface-container: #E5EEFF;
+  --color-light-surface-high: #DCE9FF;
+  --color-light-on-surface: #0B1C30;
+  --color-light-on-surface-variant: #44474E;
+  --color-light-outline: #74777F;
+  --color-light-outline-variant: #C4C6CF;
+
+  --color-dark-primary: #B0C8F1;
+  --color-dark-on-primary: #183152;
+  --color-dark-primary-container: #0F294A;
+  --color-dark-on-primary-container: #D5E3FF;
+  --color-dark-secondary: #7BD8B1;
+  --color-dark-on-secondary: #003827;
+  --color-dark-secondary-container: #017756;
+  --color-dark-on-secondary-container: #9DFBD1;
+  --color-dark-error: #FFB4AB;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-warning: #FFB68E;
+  --color-dark-warning-container: #763300;
+  --color-dark-on-warning-container: #FFDBCA;
+  --color-dark-surface: #031427;
+  --color-dark-surface-lowest: #000F21;
+  --color-dark-surface-low: #0B1C30;
+  --color-dark-surface-container: #102034;
+  --color-dark-surface-high: #1B2B3F;
+  --color-dark-surface-highest: #26364A;
+  --color-dark-on-surface: #D3E4FE;
+  --color-dark-on-surface-variant: #C4C6CF;
+  --color-dark-outline: #8E9199;
+  --color-dark-outline-variant: #314257;
+
+  --font-display: "Mulish", sans-serif;
+  --font-headline: "Mulish", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  html[lang="ur"] body {
+    font-family: "Noto Nastaliq Urdu", "Instrument Sans", sans-serif;
+    line-height: 1.9;
+  }
+  html[lang="ur"] h1,
+  html[lang="ur"] h2,
+  html[lang="ur"] h3 {
+    font-family: "Noto Nastaliq Urdu", "Mulish", sans-serif;
+    line-height: 1.6;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

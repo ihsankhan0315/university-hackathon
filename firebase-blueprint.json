@@ -1,0 +1,381 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "User Account",
+      "description": "Private user account metadata owned by the authenticated user.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "preferredLanguage": { "type": "string", "enum": ["en", "ur"] },
+        "accountStatus": { "type": "string", "enum": ["active", "suspended", "deletion_requested"] },
+        "roles": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "accountStatus", "preferredLanguage", "createdAt", "updatedAt"]
+    },
+    "Profile": {
+      "title": "Universal Identity Profile",
+      "description": "User-owned universal profile supporting individual, professional, skilled worker, freelancer, business, and organization identities.",
+      "type": "object",
+      "properties": {
+        "profileId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "profileType": { "type": "string", "enum": ["individual", "professional", "skilled_worker", "freelancer", "business", "organization", "institution"] },
+        "profileTypes": { "type": "array" },
+        "fullName": { "type": "string", "maxLength": 160 },
+        "displayName": { "type": "string", "maxLength": 160 },
+        "headline": { "type": "string", "maxLength": 200 },
+        "biography": { "type": "string", "maxLength": 3000 },
+        "avatarUrl": { "type": "string", "maxLength": 600 },
+        "languages": { "type": "array" },
+        "professionIds": { "type": "array" },
+        "professionNames": { "type": "array" },
+        "industryIds": { "type": "array" },
+        "industryNames": { "type": "array" },
+        "specializations": { "type": "array" },
+        "skills": { "type": "array" },
+        "jobTitle": { "type": "string", "maxLength": 160 },
+        "yearsExperience": { "type": "number" },
+        "qualifications": { "type": "array" },
+        "experience": { "type": "array" },
+        "memberships": { "type": "array" },
+        "countryCode": { "type": "string", "maxLength": 8 },
+        "countryName": { "type": "string", "maxLength": 100 },
+        "region": { "type": "string", "maxLength": 120 },
+        "provinceOrState": { "type": "string", "maxLength": 120 },
+        "district": { "type": "string", "maxLength": 120 },
+        "city": { "type": "string", "maxLength": 120 },
+        "locality": { "type": "string", "maxLength": 160 },
+        "businessAddress": { "type": "string", "maxLength": 300 },
+        "serviceAreas": { "type": "array" },
+        "deliveryMode": { "type": "string", "enum": ["onsite", "remote", "both"] },
+        "availability": { "type": "string", "enum": ["available", "busy", "by_appointment", "unavailable"] },
+        "latitude": { "type": "number" },
+        "longitude": { "type": "number" },
+        "geohash": { "type": "string", "maxLength": 20 },
+        "publicEmail": { "type": "string", "maxLength": 200 },
+        "publicPhone": { "type": "string", "maxLength": 40 },
+        "publicWhatsapp": { "type": "string", "maxLength": 40 },
+        "website": { "type": "string", "maxLength": 400 },
+        "socialLinks": { "type": "array" },
+        "businessType": { "type": "string", "maxLength": 120 },
+        "openingHours": { "type": "string", "maxLength": 300 },
+        "branches": { "type": "array" },
+        "teamMembers": { "type": "array" },
+        "customFields": { "type": "array" },
+        "sectionOrder": { "type": "array" },
+        "hiddenSections": { "type": "array" },
+        "searchKeywords": { "type": "array" },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "suspended"] },
+        "verificationStatus": { "type": "string", "enum": ["unverified", "pending", "verified", "rejected", "expired"] },
+        "verifiedBadges": { "type": "array" },
+        "viewCount": { "type": "number" },
+        "reviewCount": { "type": "number" },
+        "averageRating": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["profileId", "ownerUid", "profileType", "displayName", "visibility", "publicationStatus", "verificationStatus", "createdAt", "updatedAt"]
+    },
+    "Industry": {
+      "title": "Industry",
+      "description": "Dynamic industry classification.",
+      "type": "object",
+      "properties": {
+        "industryId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 120 },
+        "normalizedName": { "type": "string", "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 600 },
+        "status": { "type": "string", "enum": ["active", "pending", "merged"] },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["industryId", "name", "normalizedName", "status", "createdBy", "createdAt"]
+    },
+    "ProfessionCategory": {
+      "title": "Profession Category",
+      "description": "Dynamic category or subcategory.",
+      "type": "object",
+      "properties": {
+        "categoryId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 120 },
+        "normalizedName": { "type": "string", "maxLength": 120 },
+        "parentId": { "type": "string", "maxLength": 128 },
+        "industryId": { "type": "string", "maxLength": 128 },
+        "status": { "type": "string", "enum": ["active", "pending", "merged"] },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["categoryId", "name", "normalizedName", "status", "createdBy", "createdAt"]
+    },
+    "Profession": {
+      "title": "Profession",
+      "description": "Universal database-driven profession or user-submitted occupation.",
+      "type": "object",
+      "properties": {
+        "professionId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 120 },
+        "normalizedName": { "type": "string", "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 800 },
+        "industryName": { "type": "string", "maxLength": 120 },
+        "categoryName": { "type": "string", "maxLength": 120 },
+        "specializations": { "type": "array" },
+        "moderationStatus": { "type": "string", "enum": ["approved", "pending", "merged"] },
+        "mergedIntoId": { "type": "string", "maxLength": 128 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["professionId", "name", "normalizedName", "moderationStatus", "createdBy", "createdAt"]
+    },
+    "Skill": {
+      "title": "Skill",
+      "description": "User-defined or shared skill tag.",
+      "type": "object",
+      "properties": {
+        "skillId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 80 },
+        "normalizedName": { "type": "string", "maxLength": 80 },
+        "status": { "type": "string", "enum": ["active", "pending", "merged"] },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["skillId", "name", "normalizedName", "status", "createdBy", "createdAt"]
+    },
+    "LocationNode": {
+      "title": "Location Node",
+      "description": "Global location hierarchy node.",
+      "type": "object",
+      "properties": {
+        "locationId": { "type": "string", "maxLength": 128 },
+        "countryCode": { "type": "string", "maxLength": 8 },
+        "countryName": { "type": "string", "maxLength": 100 },
+        "region": { "type": "string", "maxLength": 120 },
+        "provinceOrState": { "type": "string", "maxLength": 120 },
+        "district": { "type": "string", "maxLength": 120 },
+        "city": { "type": "string", "maxLength": 120 },
+        "locality": { "type": "string", "maxLength": 160 },
+        "status": { "type": "string", "enum": ["active", "pending"] },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["locationId", "countryCode", "countryName", "city", "status", "createdBy", "createdAt"]
+    },
+    "PortfolioItem": {
+      "title": "Portfolio Item",
+      "description": "Portfolio project, certificate, publication, or media item.",
+      "type": "object",
+      "properties": {
+        "itemId": { "type": "string", "maxLength": 128 },
+        "profileId": { "type": "string", "maxLength": 128 },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "itemType": { "type": "string", "enum": ["project", "image", "document", "certificate", "publication", "video", "achievement"] },
+        "title": { "type": "string", "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 1200 },
+        "mediaUrl": { "type": "string", "maxLength": 800 },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["itemId", "profileId", "ownerUid", "itemType", "title", "visibility", "createdAt"]
+    },
+    "ServiceItem": {
+      "title": "Service Offering",
+      "description": "Service offered by a profile.",
+      "type": "object",
+      "properties": {
+        "serviceId": { "type": "string", "maxLength": 128 },
+        "profileId": { "type": "string", "maxLength": 128 },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 1200 },
+        "price": { "type": "string", "maxLength": 40 },
+        "currency": { "type": "string", "maxLength": 8 },
+        "pricingModel": { "type": "string", "enum": ["fixed", "hourly", "project", "consultation", "quote"] },
+        "deliveryMode": { "type": "string", "enum": ["onsite", "remote", "both"] },
+        "availability": { "type": "string", "maxLength": 120 },
+        "status": { "type": "string", "enum": ["active", "paused"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["serviceId", "profileId", "ownerUid", "name", "currency", "status", "createdAt"]
+    },
+    "VerificationRequest": {
+      "title": "Verification Request",
+      "description": "Private verification submission reviewed only by admins.",
+      "type": "object",
+      "properties": {
+        "requestId": { "type": "string", "maxLength": 128 },
+        "profileId": { "type": "string", "maxLength": 128 },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "profileDisplayName": { "type": "string", "maxLength": 160 },
+        "verificationType": { "type": "string", "enum": ["identity", "qualification", "license", "business", "organization"] },
+        "authorityName": { "type": "string", "maxLength": 160 },
+        "referenceNumber": { "type": "string", "maxLength": 120 },
+        "documentUrl": { "type": "string", "maxLength": 800 },
+        "notes": { "type": "string", "maxLength": 1000 },
+        "expiresAt": { "type": "string", "maxLength": 40 },
+        "status": { "type": "string", "enum": ["pending", "under_review", "verified", "rejected", "expired"] },
+        "rejectionReason": { "type": "string", "maxLength": 600 },
+        "reviewerUid": { "type": "string", "maxLength": 128 },
+        "reviewedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["requestId", "profileId", "ownerUid", "verificationType", "status", "createdAt", "updatedAt"]
+    },
+    "Review": {
+      "title": "Authentic Review",
+      "description": "Genuine authenticated customer review.",
+      "type": "object",
+      "properties": {
+        "reviewId": { "type": "string", "maxLength": 128 },
+        "reviewerUid": { "type": "string", "maxLength": 128 },
+        "reviewerName": { "type": "string", "maxLength": 120 },
+        "targetProfileId": { "type": "string", "maxLength": 128 },
+        "targetOwnerUid": { "type": "string", "maxLength": 128 },
+        "rating": { "type": "number" },
+        "comment": { "type": "string", "maxLength": 1500 },
+        "moderationStatus": { "type": "string", "enum": ["published", "flagged", "removed"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reviewId", "reviewerUid", "targetProfileId", "targetOwnerUid", "rating", "comment", "moderationStatus", "createdAt", "updatedAt"]
+    },
+    "Favorite": {
+      "title": "Saved Profile",
+      "description": "User favorite profile bookmark.",
+      "type": "object",
+      "properties": {
+        "favoriteId": { "type": "string", "maxLength": 128 },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "targetProfileId": { "type": "string", "maxLength": 128 },
+        "targetDisplayName": { "type": "string", "maxLength": 160 },
+        "targetProfileType": { "type": "string", "maxLength": 40 },
+        "targetProfession": { "type": "string", "maxLength": 160 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["favoriteId", "ownerUid", "targetProfileId", "targetDisplayName", "createdAt"]
+    },
+    "Inquiry": {
+      "title": "Contact Inquiry",
+      "description": "Direct inquiry from a customer to a profile owner.",
+      "type": "object",
+      "properties": {
+        "inquiryId": { "type": "string", "maxLength": 128 },
+        "senderUid": { "type": "string", "maxLength": 128 },
+        "senderName": { "type": "string", "maxLength": 120 },
+        "senderEmail": { "type": "string", "maxLength": 200 },
+        "receiverProfileId": { "type": "string", "maxLength": 128 },
+        "receiverOwnerUid": { "type": "string", "maxLength": 128 },
+        "receiverDisplayName": { "type": "string", "maxLength": 160 },
+        "subject": { "type": "string", "maxLength": 160 },
+        "message": { "type": "string", "maxLength": 2000 },
+        "reply": { "type": "string", "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["open", "replied", "closed"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["inquiryId", "senderUid", "receiverProfileId", "receiverOwnerUid", "subject", "message", "status", "createdAt", "updatedAt"]
+    },
+    "Report": {
+      "title": "Moderation Report",
+      "description": "User report on a profile, review, or profession.",
+      "type": "object",
+      "properties": {
+        "reportId": { "type": "string", "maxLength": 128 },
+        "reporterUid": { "type": "string", "maxLength": 128 },
+        "targetType": { "type": "string", "enum": ["profile", "review", "profession"] },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "reason": { "type": "string", "maxLength": 160 },
+        "details": { "type": "string", "maxLength": 1500 },
+        "status": { "type": "string", "enum": ["open", "reviewing", "resolved", "dismissed"] },
+        "resolutionNote": { "type": "string", "maxLength": 600 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reportId", "reporterUid", "targetType", "targetId", "reason", "status", "createdAt", "updatedAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "User notification record.",
+      "type": "object",
+      "properties": {
+        "notificationId": { "type": "string", "maxLength": 128 },
+        "recipientUid": { "type": "string", "maxLength": 128 },
+        "type": { "type": "string", "maxLength": 40 },
+        "title": { "type": "string", "maxLength": 120 },
+        "message": { "type": "string", "maxLength": 600 },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["notificationId", "recipientUid", "type", "title", "message", "read", "createdAt"]
+    },
+    "SearchHistory": {
+      "title": "Search History Entry",
+      "description": "Owner-scoped search history item.",
+      "type": "object",
+      "properties": {
+        "historyId": { "type": "string", "maxLength": 128 },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "queryText": { "type": "string", "maxLength": 160 },
+        "locationText": { "type": "string", "maxLength": 160 },
+        "scope": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["historyId", "ownerUid", "queryText", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "Audit Log Entry",
+      "description": "Immutable admin action audit record.",
+      "type": "object",
+      "properties": {
+        "logId": { "type": "string", "maxLength": 128 },
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "action": { "type": "string", "maxLength": 100 },
+        "targetType": { "type": "string", "maxLength": 60 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 600 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["logId", "actorUid", "action", "targetType", "targetId", "summary", "createdAt"]
+    },
+    "SupportMessage": {
+      "title": "Support Message",
+      "description": "Message submitted via Help Center contact form.",
+      "type": "object",
+      "properties": {
+        "messageId": { "type": "string", "maxLength": 128 },
+        "senderUid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 200 },
+        "subject": { "type": "string", "maxLength": 160 },
+        "message": { "type": "string", "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["open", "resolved"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["messageId", "senderUid", "email", "message", "status", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{uid}": { "schema": { "$ref": "#/entities/UserAccount" }, "description": "Private user account records." },
+    "/profiles/{profileId}": { "schema": { "$ref": "#/entities/Profile" }, "description": "Universal identity profiles." },
+    "/industries/{industryId}": { "schema": { "$ref": "#/entities/Industry" }, "description": "Dynamic industries." },
+    "/professionCategories/{categoryId}": { "schema": { "$ref": "#/entities/ProfessionCategory" }, "description": "Dynamic profession categories." },
+    "/professions/{professionId}": { "schema": { "$ref": "#/entities/Profession" }, "description": "Dynamic universal professions and custom occupations." },
+    "/skills/{skillId}": { "schema": { "$ref": "#/entities/Skill" }, "description": "Dynamic skills registry." },
+    "/locations/{locationId}": { "schema": { "$ref": "#/entities/LocationNode" }, "description": "Global location hierarchy nodes." },
+    "/portfolioItems/{itemId}": { "schema": { "$ref": "#/entities/PortfolioItem" }, "description": "Profile portfolio items and certificates." },
+    "/services/{serviceId}": { "schema": { "$ref": "#/entities/ServiceItem" }, "description": "Profile service offerings." },
+    "/verificationRequests/{requestId}": { "schema": { "$ref": "#/entities/VerificationRequest" }, "description": "Private verification requests." },
+    "/reviews/{reviewId}": { "schema": { "$ref": "#/entities/Review" }, "description": "Authentic customer reviews." },
+    "/favorites/{favoriteId}": { "schema": { "$ref": "#/entities/Favorite" }, "description": "Owner-scoped saved profiles." },
+    "/inquiries/{inquiryId}": { "schema": { "$ref": "#/entities/Inquiry" }, "description": "Direct inquiries between users and profile owners." },
+    "/reports/{reportId}": { "schema": { "$ref": "#/entities/Report" }, "description": "Moderation reports." },
+    "/notifications/{notificationId}": { "schema": { "$ref": "#/entities/Notification" }, "description": "User notifications." },
+    "/searchHistory/{historyId}": { "schema": { "$ref": "#/entities/SearchHistory" }, "description": "Owner-scoped search history." },
+    "/auditLogs/{logId}": { "schema": { "$ref": "#/entities/AuditLog" }, "description": "Immutable admin audit logs." },
+    "/supportMessages/{messageId}": { "schema": { "$ref": "#/entities/SupportMessage" }, "description": "Support inquiries from the Help Center." }
+  }
+}

@@ -1,0 +1,544 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hunarmand — Every Profession. Every Skill. Every Place.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="23b56cbbec3b383a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0F294A',
+        'brand-emerald': '#047857',
+        'light-primary': '#00142F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F294A',
+        'light-on-primary-container': '#D5E3FF',
+        'light-secondary': '#006C4E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#97F5CC',
+        'light-on-secondary-container': '#003827',
+        'light-tertiary': '#230F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#402100',
+        'light-on-tertiary-container': '#FFEEE1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-warning': '#9B4500',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA',
+        'light-on-warning-container': '#331200',
+        'light-info': '#006399',
+        'light-on-info': '#FFFFFF',
+        'light-info-container': '#CDE5FF',
+        'light-on-info-container': '#001D32',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B0C8F1',
+        'dark-primary': '#B0C8F1',
+        'dark-on-primary': '#183152',
+        'dark-primary-container': '#0F294A',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#7BD8B1',
+        'dark-on-secondary': '#003827',
+        'dark-secondary-container': '#017756',
+        'dark-on-secondary-container': '#9DFBD1',
+        'dark-tertiary': '#F2BC8B',
+        'dark-on-tertiary': '#492904',
+        'dark-tertiary-container': '#402100',
+        'dark-on-tertiary-container': '#FFEEE1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-warning': '#FFB68E',
+        'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300',
+        'dark-on-warning-container': '#FFDBCA',
+        'dark-info': '#94CCFF',
+        'dark-on-info': '#003352',
+        'dark-info-container': '#004B74',
+        'dark-on-info-container': '#CDE5FF',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#485F83',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <!-- Shared Public Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary rounded">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">hub</span>
+        </span>
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">HUNARMAND</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hidden sm:inline">Every Profession. Every Skill. Every Place.</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6">
+        <a href="../universal-search/UniversalSearch.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-secondary dark:hover:text-dark-secondary transition-colors duration-state-change">Explore</a>
+        <a href="../onboarding-builder/ProfileBuilder.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Create Identity</a>
+        <a href="#dynamic-professions" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Professions</a>
+        <a href="../info-pages/InfoCenter.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Help Center</a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <!-- Language / RTL Toggle -->
+        <button id="lang-toggle" type="button" aria-label="Switch language and layout direction" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">translate</span>
+          <span id="lang-label" data-design-text-token="label-md">EN</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark or light theme" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+          <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+        </button>
+
+        <a href="../auth/AuthFlow.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Sign In</span>
+        </a>
+
+        <a href="../onboarding-builder/ProfileBuilder.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center h-9 px-3 sm:px-4 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label whitespace-nowrap hover:bg-light-primary-container dark:hover:bg-dark-inverse-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="text-label-md sm:hidden">Join</span>
+          <span data-design-text-token="label-lg" class="text-label-lg hidden sm:inline">Create Account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Hero Section -->
+    <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin py-12 lg:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">public</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Universal Professional Identity &amp; Discovery</span>
+            </div>
+
+            <h1 id="hero-heading" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              Discover People. Explore Professions. Connect Without Boundaries.
+            </h1>
+
+            <p id="hero-subtext" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+              Create your professional identity, showcase your skills, and discover authentic professionals and businesses from anywhere in the world.
+            </p>
+
+            <!-- Hero Dual Search Interface -->
+            <form action="#search" class="p-gutter-md rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant shadow-sm flex flex-col gap-3">
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+                <!-- Search Anything Input -->
+                <div class="md:col-span-6 flex flex-col gap-1">
+                  <label for="hero-query" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Search Anything</label>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+                    <input id="hero-query" type="search" placeholder="Profession, skill, service, business, or industry" class="w-full pl-10 pr-3 py-2.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-secondary dark:focus:border-dark-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none">
+                  </div>
+                </div>
+
+                <!-- Location Input -->
+                <div class="md:col-span-4 flex flex-col gap-1">
+                  <label for="hero-location" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Location</label>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none" aria-hidden="true">location_on</span>
+                    <input id="hero-location" type="text" placeholder="Country, city, or area" class="w-full pl-10 pr-10 py-2.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-secondary dark:focus:border-dark-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none">
+                    <button type="button" title="Use My Location" aria-label="Use My Location" class="absolute right-2 p-1 rounded text-light-secondary dark:text-dark-secondary hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Search Submit -->
+                <div class="md:col-span-2 flex items-end">
+                  <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                    <span data-design-text-token="label-lg">Search</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Search Scope Chips -->
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Filter scope:</span>
+                <button type="button" class="px-2.5 py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm">All</button>
+                <button type="button" class="px-2.5 py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:border-light-secondary">Profession</button>
+                <button type="button" class="px-2.5 py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:border-light-secondary">Skill</button>
+                <button type="button" class="px-2.5 py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:border-light-secondary">Service</button>
+                <button type="button" class="px-2.5 py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:border-light-secondary">Business</button>
+                <button type="button" class="px-2.5 py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:border-light-secondary">Industry</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Brand Connectivity Illustration -->
+          <div class="lg:col-span-5">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container p-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOyD12vpkIFk0ypd50fzlEuq2ezcgJ7eEMlTnOs7tzb3F94LfslYpP2srmj-rEbb_dVDBYB5sAdXQ3P8aLmNvz8uZMtqB5QgkvWKYijCSiaebxn602hHfhHLGncpsGby3z9Sk2ic4iusjqwEuMek-a1qNgexSdSEf4_wOrtCsc_vb4yuxpn1H1MD1taJ3JMUUumZu16X5UN28yWPOAsV_fVFGSECAZ0RWqTNLHifwv10U-GUcRDIeHr6k" alt="Abstract global connectivity network representing every profession, skill, and place on Hunarmand" class="w-full h-auto rounded-md object-cover aspect-[4/3]" data-stitch-original-src="7810093b34b39c6c===../../images/hero_connectivity.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discovery Pathways -->
+    <section id="discover" class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin py-12 lg:py-section">
+      <div class="flex flex-col gap-2 mb-8">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Explore the Network</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose">
+          Discover only authentic, user-published records across occupations, skills, businesses, and organizations worldwide.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <a href="#explore-professionals" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-4 p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-secondary dark:hover:border-dark-secondary transition-colors duration-state-change">
+          <div class="flex flex-col gap-3">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+              <span class="material-symbols-outlined" aria-hidden="true">person_search</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Discover Professionals</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Find independent professionals, skilled workers, doctors, engineers, teachers, and artisans.</p>
+          </div>
+          <span class="inline-flex items-center gap-1 font-label text-label-md text-light-secondary dark:text-dark-secondary">
+            <span data-design-text-token="label-md">Browse Directory</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <a href="#explore-businesses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-4 p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-secondary dark:hover:border-dark-secondary transition-colors duration-state-change">
+          <div class="flex flex-col gap-3">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+              <span class="material-symbols-outlined" aria-hidden="true">storefront</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Discover Businesses</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Explore shops, companies, clinics, workshops, and registered service providers.</p>
+          </div>
+          <span class="inline-flex items-center gap-1 font-label text-label-md text-light-secondary dark:text-dark-secondary">
+            <span data-design-text-token="label-md">Browse Businesses</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <a href="#explore-skills" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-4 p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-secondary dark:hover:border-dark-secondary transition-colors duration-state-change">
+          <div class="flex flex-col gap-3">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+              <span class="material-symbols-outlined" aria-hidden="true">construction</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Discover Skills</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Search user-defined skills, technical crafts, certifications, and specializations.</p>
+          </div>
+          <span class="inline-flex items-center gap-1 font-label text-label-md text-light-secondary dark:text-dark-secondary">
+            <span data-design-text-token="label-md">Explore Skills</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <a href="#explore-organizations" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-4 p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-secondary dark:hover:border-dark-secondary transition-colors duration-state-change">
+          <div class="flex flex-col gap-3">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+              <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Organizations &amp; Places</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Locate educational institutes, healthcare facilities, nonprofits, and regional hubs.</p>
+          </div>
+          <span class="inline-flex items-center gap-1 font-label text-label-md text-light-secondary dark:text-dark-secondary">
+            <span data-design-text-token="label-md">Explore Locations</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Empty-State Discovery Guarantee -->
+    <section class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin pb-12">
+      <div class="p-gutter-xl rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-dashed border-light-outline dark:border-dark-outline flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-start gap-4 max-w-2xl">
+          <span class="inline-flex items-center justify-center w-12 h-12 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-primary dark:text-dark-primary shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">inventory_2</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">No Prepopulated Profiles — 100% Authentic Records</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Every profile, portfolio, service, and review on Hunarmand is created independently by real users. Published records appear in discovery as soon as members publish their identities.
+            </p>
+          </div>
+        </div>
+        <a href="#create-identity" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label text-label-lg shrink-0 hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_add</span>
+          <span data-design-text-token="label-lg">Create Professional Identity</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Create Your Professional Identity (Account Types) -->
+    <section id="create-identity" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-y border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin py-12 lg:py-section">
+        <div class="flex flex-col gap-2 mb-8">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Create Your Professional Identity</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose">
+            Start with a clean, empty account and build your profile with modular sections, custom fields, and multiple roles under one account.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-6 p-gutter-lg rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">badge</span>
+              </span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Join as an Individual</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                For independent professionals, skilled workers, freelancers, researchers, doctors, engineers, teachers, drivers, and artisans.
+              </p>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Start Individual Profile</span>
+            </button>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-6 p-gutter-lg rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary">
+                <span class="material-symbols-outlined" aria-hidden="true">business_center</span>
+              </span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Register a Business</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                For business owners, shopkeepers, agencies, studios, clinics, workshops, and multi-location service companies.
+              </p>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-lg">Register Business</span>
+            </button>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-6 p-gutter-lg rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex flex-col gap-3">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                <span class="material-symbols-outlined" aria-hidden="true">domain</span>
+              </span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Register an Organization</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                For educational institutes, healthcare facilities, nonprofits, associations, and authorized public institutions.
+              </p>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Register Organization</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Profession System Showcase -->
+    <section id="dynamic-professions" class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin py-12 lg:py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-4">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">A Universal, User-Defined Profession System</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance">
+            Hunarmand never restricts you to a closed dropdown. Search existing occupations, enter your exact job title, or define a brand-new profession, industry, and nested category on the spot.
+          </p>
+          <ul class="flex flex-col gap-3 pt-2">
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary mt-0.5" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Add multiple professions, specializations, and custom skills under one identity.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary mt-0.5" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Suggest new categories and industries for platform-wide taxonomy inclusion.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary mt-0.5" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Verification is earned via document review—new profiles start Unverified by default.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-6 p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-4">
+          <div class="flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant pb-3">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Dynamic Profession Selector</span>
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">radio_button_unchecked</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Unverified Default</span>
+            </span>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Search or Create Profession</span>
+            <input type="text" placeholder="Type any profession, trade, or occupation..." class="w-full px-3.5 py-2.5 rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-secondary focus-visible:ring-2 focus-visible:ring-light-secondary focus:outline-none">
+          </label>
+          <div class="p-3 rounded bg-light-surface-container-low dark:bg-dark-surface-container-high flex items-center justify-between gap-3">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Can&#39;t find your exact occupation?</span>
+            <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span data-design-text-token="label-md">Define Custom Profession</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Public Footer -->
+  <footer id="footer" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex flex-col gap-1">
+        <span data-design-text-token="title-md" class="font-headline text-title-md font-bold text-light-on-surface dark:text-dark-on-surface">HUNARMAND</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Every Profession. Every Skill. Every Place.</span>
+      </div>
+      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a href="#about" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">About</a>
+        <a href="#contact" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Contact</a>
+        <a href="#help" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Help Center</a>
+        <a href="#faq" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">FAQ</a>
+        <a href="#privacy" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Privacy Policy</a>
+        <a href="#terms" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const html = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const langBtn = document.getElementById('lang-toggle');
+      const langLabel = document.getElementById('lang-label');
+      const heroHeading = document.getElementById('hero-heading');
+      const heroSubtext = document.getElementById('hero-subtext');
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          const isDark = html.classList.toggle('dark');
+          themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        });
+      }
+
+      if (langBtn) {
+        let isUrdu = false;
+        langBtn.addEventListener('click', function () {
+          isUrdu = !isUrdu;
+          html.setAttribute('dir', isUrdu ? 'rtl' : 'ltr');
+          html.setAttribute('lang', isUrdu ? 'ur' : 'en');
+          langLabel.textContent = isUrdu ? 'اردو' : 'EN';
+          if (isUrdu) {
+            heroHeading.textContent = 'لوگوں کو دریافت کریں۔ پیشے تلاش کریں۔ سرحدوں کے بغیر جڑیں۔';
+            heroSubtext.textContent = 'اپنی پیشہ ورانہ شناخت بنائیں، اپنی مہارتیں دکھائیں، اور دنیا بھر سے مستند پیشہ ور افراد اور کاروبار دریافت کریں۔';
+          } else {
+            heroHeading.textContent = 'Discover People. Explore Professions. Connect Without Boundaries.';
+            heroSubtext.textContent = 'Create your professional identity, showcase your skills, and discover authentic professionals and businesses from anywhere in the world.';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

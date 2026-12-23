@@ -1,0 +1,6 @@
+{
+  "name": "HUNARMAND",
+  "description": "Universal Professional Identity, Discovery & Business Network for every profession, skill, trade, business, and organization worldwide.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
